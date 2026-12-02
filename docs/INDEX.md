@@ -181,6 +181,7 @@ Planning and specifications:
 │   └── metrics.md
 ├── 10-deployment/
 │   ├── android-deployment.md
+│   ├── play-store-release-plan.md
 │   ├── ios-deployment.md
 │   ├── version-strategy.md
 │   └── release-checklist.md

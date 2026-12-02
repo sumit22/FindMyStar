@@ -259,6 +259,7 @@ point of use (e.g., camera permission when opening AR mode).
 
 ## 10. Related Documents
 
+- [Play Store Release Plan](./play-store-release-plan.md) -- step-by-step plan for the first Google Play release (1.0.0)
 - [Version Strategy](./version-strategy.md) -- versioning policy and planned releases
 - [Release Checklist](./release-checklist.md) -- step-by-step release procedure
 - [iOS Deployment](./ios-deployment.md) -- iOS-specific build and submission
